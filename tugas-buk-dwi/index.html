@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOLESPACE | Toko Sepatu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">SOLE<span>SPACE.</span></a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#produk">Produk</a>
+            <a href="#tentang">Tentang</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+
+        <button class="cart-btn" onclick="lihatKeranjang()">
+            🛍 Keranjang (<span id="jumlah-cart">0</span>)
+        </button>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-text">
+                <p class="tagline">STEP INTO YOUR STYLE</p>
+                <h1>Temukan Sepatu<br>Favoritmu <span>Di Sini.</span></h1>
+                <p class="description">
+                    Koleksi sepatu pilihan untuk menemani setiap langkahmu.
+                    Nyaman, stylish, dan cocok untuk semua aktivitas.
+                </p>
+                <a href="#produk" class="btn">Belanja Sekarang →</a>
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85"
+                    alt="Sepatu sneakers merah">
+                <div class="image-label">
+                    <small>NEW COLLECTION</small>
+                    <h3>Find Your<br>Perfect Pair.</h3>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div>🚚 <span>Gratis Ongkir*</span></div>
+            <div>✓ <span>Produk Berkualitas</span></div>
+            <div>💳 <span>Belanja Mudah</span></div>
+        </section>
+
+        <section class="products-section" id="produk">
+            <div class="section-heading">
+                <div>
+                    <p class="tagline">OUR COLLECTION</p>
+                    <h2>Sepatu Pilihan</h2>
+                </div>
+                <input
+                    type="search"
+                    id="search"
+                    placeholder="Cari nama sepatu..."
+                    aria-label="Cari sepatu">
+            </div>
+
+            <div class="filters">
+                <button class="filter active" data-kategori="Semua">Semua</button>
+                <button class="filter" data-kategori="Sneakers">Sneakers</button>
+                <button class="filter" data-kategori="Sport">Sport</button>
+                <button class="filter" data-kategori="Casual">Casual</button>
+            </div>
+
+            <div class="product-grid" id="product-grid"></div>
+        </section>
+
+        <section class="about" id="tentang">
+            <p class="tagline">ABOUT SOLESPACE</p>
+            <h2>Langkah Kecil, Gaya Besar.</h2>
+            <p>
+                SOLESPACE hadir untuk memberikan pilihan sepatu yang
+                memadukan kenyamanan, kualitas, dan gaya modern.
+                Temukan pasangan sepatu yang sesuai dengan gayamu.
+            </p>
+        </section>
+
+        <section class="contact" id="kontak">
+            <h2>Siap Menemukan Sepatumu?</h2>
+            <p>Jelajahi koleksi kami dan temukan gaya favoritmu.</p>
+            <a href="#produk" class="btn">Lihat Koleksi</a>
+        </section>
+    </main>
+
+    <footer>
+        <a href="#home" class="logo">SOLE<span>SPACE.</span></a>
+        <p>© 2026 SOLESPACE. Website toko sepatu.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
