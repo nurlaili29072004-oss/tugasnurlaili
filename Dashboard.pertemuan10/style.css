@@ -1,0 +1,64 @@
+:root {
+    --sidebar-width: 260px;
+    --active-menu: #f8f9fa;
+}
+
+body {
+    font-family: "Sagoe UI", Tohosa, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+#wrapper {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+}
+
+#sidebar {
+    width: var(--sidebar-width);
+    min-width: var(--sidebar-width);
+    transition: margin-left var(--transition-speed) ease;
+    z-index: 1050;
+}
+
+.sidebar-nav {
+    display: block;
+    width: 100%;
+}
+
+.sidebar-nav .nav-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 1.25rem;
+    border-radius: 0.375rem;
+    margin: 0.2rem 0.75rem;
+    font-weight: 400;
+}
+
+.sidebar-nav .nav-link:active {
+    background-color: rgb(154, 153, 153);
+    color: #73ace4;
+}
+
+.sidebar-nav .nav-link:hover {
+    background-color: rgb(154, 153, 153);
+    color: #73ace4;
+}
+
+.sidebar-nav .menu-text {
+    transform: translateX(5px);
+}
+
+.sidebar-nav .nav-link:not(.active):hover .menu-text {
+    transform: translateX(5px);
+}
+
+.sidebar-nav .menu-icon {
+    display: inliine-block;
+    transition: transform .5s ease;
+}
+ .sidebar-nav .nav-link:not(.active):hover .menu-icon {
+    transform: rotateY(180deg);
+}
