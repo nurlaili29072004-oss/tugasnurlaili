@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id" data-bs-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -79,5 +79,46 @@
             </ul>
         </aside>
     </div>
+
+    <div id>
+
+    </div>
+
+    <i... Bootstrap 5 js boodle..i>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+        const temaTersimpan = localStorage.getItem("tema");
+        const htmlElement = document.documentElement;
+        const btnToggleTheme = document.getElementById("themeIcon");
+        btnToggleTheme.addEventListener("click", klikTheme);
+
+        if (temaTersimpan == 'dark') {
+            htmlElement.setAttribute("data-bs-theme", "dark");
+            btnToggleTheme.classList.remove("fa-moon");
+            btnToggleTheme.classList.add("fa-sun");
+            localStorage.setItem("tema", "dark");
+        } else {
+            htmlElement.setAttribute("data-bs-theme", "light");
+            btnToggleTheme.classList.remove("fa-sun");
+            btnToggleTheme.classList.add("fa-moon");
+            localStorage.setItem("tema", "light");
+            
+        }
+
+        function klikTheme() {
+            const currentTheme = htmlElement.getAttribute("data-bs-theme");
+            if (currentTheme == "drak") {
+                htmlElement.setAttribute("data-bs-theme", "light");
+                btnToggleTheme.classList.remove("fa-sun");
+                btnToggleTheme.classList.add("fa-moon");
+                localStorage.setItem("tema", "light");
+            } else {
+                htmlElement.setAttribute("data-bs-theme", "dark");
+                btnToggleTheme.classList.remove("fa-moon");
+                btnToggleTheme.classList.add("fa-sun");
+                localStorage.setItem("tema", "dark");
+            }
+        }
 </body>
 </html>
